@@ -1,5 +1,7 @@
 # Personal Expense Tracker (WPF / .NET 10)
 A clean, offline-first desktop expense management application built with **C#**, **.NET 10**, and **WPF**, demonstrating strict **MVVM architecture**, **Dependency Injection**, **SQLite persistance**, and **Unit Testing**.
+## Download & Run(Windows x64)
+Download the standalone build directly **['ProjectAlpha-v1.0.0-win-x64.zip'](https://github.com/selestiel/ProjectAlpha-Expense-Tracker/releases/download/v1.0.0/ProjectAlpha-v1.0.0-win-x64.zip)** (or browse all versions on the **[Releases](https://github.com/selestiel/ProjectAlpha-Expense-Tracker/releases)** page). Extract the archive, and launch 'ProjectAlpha.exe'-no separate .NET runtime installation required. 
 ## Features
 - **Expense Managment(CRUD):** Add and delete expenses with locale-safe deciaml parsing(supports both'.' and ',' separators.
 - **Real-Time Analytics:** Live LINQ-powered dashboard cards displaying **Total Spent**, **Transaction Count**, and **Top Spending Category**.
