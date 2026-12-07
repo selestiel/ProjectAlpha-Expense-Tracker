@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ProjectAlpha.Tests/ProjectAlpha.Tests.csproj" Id="8f80c278-e93e-4fd7-a3ae-98b13a556a33" />
+  <Project Path="ProjectAlpha/ProjectAlpha.csproj" />
+</Solution>
